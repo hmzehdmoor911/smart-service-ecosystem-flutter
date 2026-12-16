@@ -1,0 +1,11 @@
+﻿my/build/
+my/.dart_tool/
+my/.idea/
+my/android/.gradle/
+my/ios/Pods/
+my/ios/.symlinks/
+my/.flutter-plugins
+my/.flutter-plugins-dependencies
+*.log
+.DS_Store
+Thumbs.db
